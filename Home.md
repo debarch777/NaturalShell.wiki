@@ -1,5 +1,3 @@
-Welcome to the NaturalShell wiki!
-
 # NaturalShell Wiki
 
 Welcome to the NaturalShell Wiki! Here you'll find comprehensive guides on how to use NaturalShell to its fullest potential, including installation instructions, configuration options, usage examples, and more. Let's dive in!
